@@ -1,6 +1,5 @@
 node_modules/
 dist/
-.env
 .last_buy
 *.log
 .DS_Store
